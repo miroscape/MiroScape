@@ -56,7 +56,7 @@ const data = [
     },
     {
         key: '2',
-        name:'Mouse RM3 DEGs:',
+        name:'Mouse MR3 DEGs:',
         age:'Download sn DE Results',
         downloadable: true,
         filename: 'mouse_sn_DE.csv'
